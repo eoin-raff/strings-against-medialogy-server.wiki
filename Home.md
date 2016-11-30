@@ -1,1 +1,4 @@
-Welcome to the strings-against-medialogy-server wiki!
+Welcome to the strings-against-medialogy-server wiki!    
+    
+For this mini project we have recreated the game "Cards Against Humanity" and called it "Strings Against Medialogy".
+In this game you need to be three or more players, of whom one will be the judge. The players take turns at being the judge, so that for each round in the game, a new player is the judge. When the game begins each player gets five "answer cards", and one "question card" is presented on which there is a blank phrase. Every player then picks one of their "answer cards" to fill in the blank phrase on the "question card". The role of the judge is then to pick the "answer card" that filled in the blank phrase in the funniest way, and the player who submitted this card gets a point. The judge is of course not able to submit an "answer card". Then a new round begins, a new player becomes the judge, and the players will receive a new "answer card", so that all players have five "answer cards" at all time.    
