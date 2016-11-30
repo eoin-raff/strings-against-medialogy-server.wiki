@@ -13,7 +13,7 @@ Amalie:
 
 Nina:   
 -Make basic TCP client that can connect to TCP server   
--Make UI for the client - make it receive and show cards from server + make it possible for player to pick a card   
+-Make the client receive and show cards from server and make it possible for player to pick a card   
 
 Adam:   
 -Make the client send username of each player to the server   
