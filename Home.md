@@ -5,6 +5,18 @@ In this game you need to be three or more players, of whom one will be the judge
 
 For the server and client to communicate in this game, we used the TCP protocol, which is a complex, connection oriented, reliable and adaptive protocol. The TCP is used to ensure that all data sent over the network is received in the correct order and that nothing is missing. If anything is lost or corrupted the TCP will make sure that it is sent again.The TCP protocol can however be quite slow in comparison to other protocols since it has to handle all of these things. By using TCP the connection between the client and server is open during the whole game. 
 
+We had some problems with tracking contributions on Github, so it seems that some of us has done a lot while others have done nothing. We did however all contribute to this problem and a list of all the tasks and who have done what can be seen below:
 
-First of all, there were some students who had problems with tracking contributions on GitHub. In case this happens, PLEASE continue using GitHub and tracking but mention that you had problems in your documentation and add a list in your wiki with who has done what. This only in case you experience problems!
+Amalie:
+-Make basic TCP server that can accept multiple clients
+-Make server collect all usernames in a list and have it choosing a new judge from this list every turn
+
+Nina:
+-Make basic TCP client that can connect to TCP server
+-Make UI for the client - make it receive and show cards from server + make it possible for player to pick a card
+
+Adam:
+-Make the client send username of each player to the server
+-Make basic client lobby for presenting the game options for the players
+-Make server collect all answers from players in a list and send it to judge
 
