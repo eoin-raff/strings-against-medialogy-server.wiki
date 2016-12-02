@@ -9,3 +9,5 @@ After you have downloaded the project you can open it. Here you will see a Basic
 When the script is open just run it and wait for it to open. 
 
 !!! REMEMBER TO RUN THE SERVER BEFORE RUNNING THE CLIENT !!!
+
+When the program is running it will wait for 3 clients to connect and then start the game.
