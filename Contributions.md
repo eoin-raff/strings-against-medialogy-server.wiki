@@ -1,4 +1,4 @@
-We had some problems with tracking contributions on Github, so on Github it looks like some of us has done a lot while others have done nothing. We did however all contribute to this mini project by doing a part of the code each, and a list of all the tasks and who have done what can be seen below:   
+We had some problems with tracking contributions on Github, so on the Github graphs it looks like some of us has done a lot while others have done nothing. We did however all contribute to this mini project by doing a part of the code each. 
 
 Amalie:   
 -Make basic TCP server that can accept multiple clients    
