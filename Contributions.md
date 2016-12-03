@@ -15,13 +15,17 @@ Adam:
 -Make server read Q and A files from relative paths instead of absolute paths   
    
 Sune:   
--Make decks from text files - lists of strings for Questions and Answers decks   
+- Make decks from text files - lists of strings for Questions and Answers decks 
+- Make function to choose a random question and display it to the players   
+- Make function that deals 5 answer cards to each player and delete these cards from the list     
    
 Thomas:       
--Make point system    
--Make function to choose a random question and display it to the players   
--Make function that deals 5 answer cards to each player and delete these cards from the list   
--Make the game wait for enough players before it starts   
+- Make point system    
+- Make the game wait for enough players before it starts   
+- Make server send and receive from client at the right times (Synchronise communication)
+- Make server send the answer cards to each client 
     
 Eoin:         
--Make it possible for the client to judge received cards   
+- Make it possible for the client to judge received cards  
+- Make client send and receive from server at the right times (Synchronise communication) 
+ 
